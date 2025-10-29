@@ -1,0 +1,9 @@
+# Docker Compose local data
+n8n_data/
+n8n_db/
+
+# Local env file (copy from .env.example)
+.env
+
+# macOS
+.DS_Store
